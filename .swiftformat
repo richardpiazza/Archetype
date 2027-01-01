@@ -1,0 +1,19 @@
+# Compiler
+--languagemode 6
+--swiftversion 6.2
+
+# Options
+--exclude derivedData
+--ifdef no-indent
+--indent 4
+
+# Rules
+--disable blankLinesAtStartOfScope
+--disable hoistPatternLet
+--disable nestedIf
+--disable redundantType
+--disable repeatedGuard
+--disable swiftTestingTestCaseNames
+--disable unusedArguments
+--disable wrapArguments
+--disable wrapPropertyBodies
